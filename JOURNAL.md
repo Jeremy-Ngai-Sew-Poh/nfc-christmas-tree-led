@@ -12,3 +12,12 @@ I worked on a full wave bridge rectifier to convert nfc's 13.56mhz radio into sm
 ![journal](images/journal/journal1.1.png)
 
 **Total time spent: 1 hours**
+
+# December 10: Completed NFC PCB layout
+
+I worked on the pcb layout of this nfc pcb, its my first time wiring coils lol but it was fun indeed. im hoping that the card looks nice in person lol.
+
+![journal](images/journal/journal2.1.png)
+![journal](images/journal/journal2.2.png)
+
+**Total time spent: 2 hours**
