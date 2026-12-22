@@ -16,3 +16,4 @@
 | 0805 Capacitor Ceramic | 15pF | 1 | [aliexpress](https://s.click.aliexpress.com/e/_c4q3fT3f) | $0.50 |
 | 0805 Capacitor Ceramic | 1uF | 1 | [aliexpress](https://s.click.aliexpress.com/e/_c4q3fT3f) | $0.50 |
 | 0805 Resistor | 470 ohm | 13 | [aliexpress](https://s.click.aliexpress.com/e/_c3pTVt5F) | $1.00 |
+| **Total** | | | | **$10.00** |
