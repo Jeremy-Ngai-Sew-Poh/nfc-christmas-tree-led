@@ -1,5 +1,14 @@
 # NFC Christmas Tree LED PCB (WIP)
 
+When tapped against a phone, the 13 christmas colored led starts blinking without battery!
+
+## Real World Tests
+The light behaviour depend on the phone transmitter because there is no NFC tag IC.
+
+* **iPhone (Read Mode): ** Continuous blink (Tested on iPhone 15 Pro). 
+* **iPhone (Idle): ** Blink once when tapped unless moved again (Tested on iPhone 15 Pro).
+* **Android (Unlocked, NFC on): ** Blinks 4 times when tapped unles moved again (Tested on Honor 600 Pro).
+
 ## Repository Structure 
 * `easyeda`: Contains gerber file and easyeda project.
 * `images`: Project images.
@@ -17,3 +26,5 @@
 | 0805 Capacitor Ceramic | 1uF | 1 | [aliexpress](https://s.click.aliexpress.com/e/_c4q3fT3f) | $0.50 |
 | 0805 Resistor | 470 ohm | 13 | [aliexpress](https://s.click.aliexpress.com/e/_c3pTVt5F) | $1.00 |
 | **Total** | | | | **$10.00** |
+
+## PCB Layout 
