@@ -1,6 +1,9 @@
 # NFC Christmas Tree LED PCB (WIP)
 
-<img src="images/blinking.gif" width="450" alt="blinking demo" />
+<img src="images/blinking.gif" width="600" alt="blinking demo" />
+
+![Blinking Image](images/lights_on.png)
+![Front Image](images/front.jpg)
 
 When tapped against a phone, the 13 christmas colored led starts blinking without battery!
 
@@ -32,3 +35,6 @@ The light behaviour depend on the phone transmitter because there is no NFC tag 
 | **Total** | | | | **$10.00** |
 
 ## PCB Layout 
+![Schematics](images/schematics.png)
+![Front layout](images/front_layout.png)
+![Back layout](images/back_layout.png)
