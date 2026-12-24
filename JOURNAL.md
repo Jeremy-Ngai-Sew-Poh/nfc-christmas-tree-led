@@ -30,7 +30,7 @@ The pcb finally arrived lol. i think this build has the most smd component ive e
 
 **Total time spent: 1.5 hours**
 
-# December 21: Write README and organise files
+# December 24: Write README and organise files
 
 yay it is working surprizingly! today i wrote the readme to document it and also made the bom.csv. shipping now
 
