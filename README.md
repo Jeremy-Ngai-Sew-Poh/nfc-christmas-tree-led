@@ -2,14 +2,16 @@
 
 When tapped against a phone, the 13 christmas colored led starts blinking without battery!
 
+Uses passive RF harvester with PCB coil and full wave rectifier to power the christmas tree.
+
 ## Real World Tests
 The light behaviour depend on the phone transmitter because there is no NFC tag IC.
 
-* **iPhone (Read Mode): ** Continuous blink (Tested on iPhone 15 Pro). 
-* **iPhone (Idle): ** Blink once when tapped unless moved again (Tested on iPhone 15 Pro).
-* **Android (Unlocked, NFC on): ** Blinks 4 times when tapped unles moved again (Tested on Honor 600 Pro).
+* **iPhone (Read Mode):** Continuous blink (Tested on iPhone 15 Pro). 
+* **iPhone (Idle):** Blink once when tapped unless moved again (Tested on iPhone 15 Pro).
+* **Android (Unlocked, NFC on):** Blinks 4 times when tapped unles moved again (Tested on Honor 600 Pro).
 
-## Repository Structure 
+## Repository Structure
 * `easyeda`: Contains gerber file and easyeda project.
 * `images`: Project images.
 
