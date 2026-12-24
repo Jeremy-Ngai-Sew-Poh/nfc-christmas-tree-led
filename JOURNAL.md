@@ -22,10 +22,18 @@ I worked on the pcb layout of this nfc pcb, its my first time wiring coils lol b
 
 **Total time spent: 2 hours**
 
-# December 21: Solder PCB and test
+# December 21: Solder PCB and test lights
 
 The pcb finally arrived lol. i think this build has the most smd component ive ever designed. really love how it turns out it was really bright and really beautiful. the bat54s in the sot-23 footprint has really small pad and i kept putting too much solder.
 
 ![journal](images/journal/journal3.1.png)
 
 **Total time spent: 1.5 hours**
+
+# December 21: Write README and organise files
+
+yay it is working surprizingly! today i wrote the readme to document it and also made the bom.csv. shipping now
+
+![journal](images/journal/journal4.1.png)
+
+**Total time spent: 1 hours**
