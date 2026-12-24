@@ -1,5 +1,7 @@
 # NFC Christmas Tree LED PCB (WIP)
 
+<img src="images/blinking.gif" width="450" alt="blinking demo" />
+
 When tapped against a phone, the 13 christmas colored led starts blinking without battery!
 
 Uses passive RF harvester with PCB coil and full wave rectifier to power the christmas tree.
