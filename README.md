@@ -1,4 +1,4 @@
-# NFC Christmas Tree LED PCB (WIP)
+# NFC Christmas Tree LED PCB
 
 <img src="images/blinking.gif" width="600" alt="blinking demo" />
 
