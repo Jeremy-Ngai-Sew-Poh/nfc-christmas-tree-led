@@ -7,7 +7,7 @@
 
 ![Front Image](images/front.jpg)
 
-When tapped against a phone, the 13 christmas colored led starts blinking without battery!
+When tapped against a phone, the 13 christmas colored led starts blinking without battery! I made this project to learn abit about RF, looking to improve it too
 
 Uses passive RF harvester with PCB coil and full wave rectifier to power the christmas tree.
 
