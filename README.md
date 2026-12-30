@@ -12,7 +12,7 @@ When tapped against a phone, the 13 christmas colored led starts blinking withou
 Uses passive RF harvester with PCB coil and full wave rectifier to power the christmas tree.
 
 ## Real World Tests
-The light behaviour depend on the phone transmitter because there is no NFC tag IC.
+The light behaviour really depend on your phone transmitter cause there is no NFC tag IC.
 
 * **iPhone (Read Mode):** Continuous blink (Tested on iPhone 15 Pro). 
 * **iPhone (Idle):** Blink once when tapped unless moved again (Tested on iPhone 15 Pro).
